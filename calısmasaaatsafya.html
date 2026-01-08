@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Altay Cafe | ÇALIŞMA SAATLERİ</title>
+    <link rel="icon" href="img/logo.jpg" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <style>
+        body { margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; background-color: #f4f1ea; display: flex; flex-direction: column; min-height: 100vh; }
+        header { background-color: #2c1810; padding: 15px 0; width: 100%; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+        nav { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 15px; }
+        nav a { color: #d4a373; text-decoration: none; font-size: 1.1rem; padding: 8px 12px; transition: all 0.3s ease; border-radius: 5px; }
+        nav a:hover { color: #fff; background-color: rgba(255,255,255,0.1); }
+        @media screen and (max-width: 600px) { nav a { font-size: 0.95rem; padding: 5px 8px; } }
+
+        /* Saat Sayfası*/
+        .content-wrapper { flex: 1; display: flex; justify-content: center; align-items: center; width: 100%; padding: 20px; }
+        .hours-card { background: #fff; padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); width: 100%; max-width: 450px; border-top: 5px solid #4a3b2b; text-align: center; }
+        .hours-item { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px dashed #eee; color: #555; }
+        #status-badge { display: inline-block; margin-top: 25px; padding: 8px 20px; border-radius: 20px; font-size: 14px; font-weight: bold; transition: all 0.3s ease; }
+        .footer-alt { margin-top: auto; padding: 20px; color: #aaa; font-size: 14px; text-align: center; }
+    </style>
+
+    <header>
+        <nav>
+            <a href="ana.html">Ana Sayfa</a>
+            <a href="index.html">Menü</a>
+            <a href="galerisayfa.html">Galeri</a>
+            <a href="ilesitimsayfa.html">İletişim</a>
+            <a href="hakkımızdasayfa.html">Hakkımızda</a>
+            <a href="calısmasaaatsafya.html">Saatler</a>
+        </nav>
+    </header>
+
+    <div class="content-wrapper">
+        <div class="hours-card">
+            <h2 style="color: #4a3b2b; letter-spacing: 2px;">ÇALIŞMA SAATLERİ</h2>
+            <p style="color: #888; font-size: 14px; margin-bottom: 30px;">Altay Cafe | Taptaze Bir Mola</p>
+
+            <div class="hours-list">
+                <div class="hours-item"><strong>Pazartesi - Perşembe</strong> <span>08:00 - 22:00</span></div>
+                <div class="hours-item"><strong>Cuma</strong> <span>08:00 - 23:00</span></div>
+                <div class="hours-item"><strong>Cumartesi</strong> <span>09:00 - 23:00</span></div>
+                <div class="hours-item"><strong>Pazar</strong> <span>10:00 - 21:00</span></div>
+            </div>
+
+            <div id="status-badge">Kontrol ediliyor...</div>
+            
+            <p style="margin-top: 15px; font-size: 12px; color: #bbb; font-style: italic;">
+                * Saatler bulunduğunuz cihazın saatine göre hesaplanır.
+            </p>
+        </div>
+    </div>
+
+    <footer class="footer-alt">
+       © 2025 Alperen ALTAY Web Tasarım Ödevi
+    </footer>
+
+    <script>
+        function saatKontrol() {
+            const simdi = new Date();
+            const gun = simdi.getDay(); 
+            const saat = simdi.getHours();
+            const dakika = simdi.getMinutes();
+            const suankiVakit = saat * 100 + dakika;
+
+            let acilis, kapanis;
+            const badge = document.getElementById('status-badge');
+
+            if (gun >= 1 && gun <= 4) { acilis = 800; kapanis = 2200; } 
+            else if (gun === 5) { acilis = 800; kapanis = 2300; } 
+            else if (gun === 6) { acilis = 900; kapanis = 2300; } 
+            else { acilis = 1000; kapanis = 2100; }
+
+            if (suankiVakit >= acilis && suankiVakit < kapanis) {
+                badge.innerHTML = "● Şu An Açığız";
+                badge.style.backgroundColor = "#e8f5e9";
+                badge.style.color = "#2e7d32";
+            } else {
+                badge.innerHTML = "● Şu An Kapalıyız";
+                badge.style.backgroundColor = "#ffebee";
+                badge.style.color = "#c62828";
+            }
+        }
+        saatKontrol();
+    </script>
+</body>
+</html>

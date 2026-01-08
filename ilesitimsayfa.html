@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Altay Cafe | İLETİŞİM</title>
+    <link rel="icon" href="img/logo.jpg" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f1ea;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: #2c1810;
+            padding: 15px 0;
+            width: 100%;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav a {
+            color: #d4a373;
+            text-decoration: none;
+            font-size: 1.1rem;
+            padding: 8px 12px;
+            transition: all 0.3s ease;
+            border-radius: 5px;
+        }
+
+        nav a:hover {
+            color: #fff;
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        @media screen and (max-width: 600px) {
+            nav a {
+                font-size: 0.95rem;
+                padding: 5px 8px;
+            }
+        }
+
+        /* İletişim */
+        .content-wrapper {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .item {
+            margin-bottom: 20px;
+        }
+
+        .item h3 {
+            font-size: 14px;
+            color: #333;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        .item p {
+            margin: 0;
+            color: #666;
+            font-size: 16px;
+        }
+
+        .about-section {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+
+        .footer-alt {
+            margin-top: 50px;
+            font-size: 12px;
+            color: #aaa;
+            text-align: center;
+            padding-bottom: 20px;
+        }
+    </style>
+
+    <header>
+        <nav>
+            <a href="ana.html">Ana Sayfa</a>
+            <a href="index.html">Menü</a>
+            <a href="galerisayfa.html">Galeri</a>
+            <a href="ilesitimsayfa.html">İletişim</a>
+            <a href="hakkımızdasayfa.html">Hakkımızda</a>
+            <a href="calısmasaaatsafya.html">Saatler</a>
+        </nav>
+    </header>
+
+    <div class="content-wrapper">
+        <div class="container">
+            <div class="info-section">
+                <div class="item">
+                    <h3>AD SOYAD</h3>
+                    <p>Alperen ALTAY</p>
+                </div>
+                <div class="item">
+                    <h3>TELEFON</h3>
+                    <p>+90 534 981 26 92</p>
+                </div>
+                <div class="item">
+                    <h3>E-POSTA</h3>
+                    <p>alperenalltay@gmail.com</p>
+                </div>
+                <div class="item">
+                    <h3>YAŞADIĞI YER</h3>
+                    <p>Sakarya, Türkiye</p>
+                </div>
+            </div>
+
+            <div class="about-section">
+                <h3>İletişim Bilgileri Hakkında</h3>
+                <p>Altay Cafe ile ilgili her türlü soru, öneri ve iş birliği talepleriniz için yukarıdaki bilgiler
+                    üzerinden bana ulaşabilirsiniz.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-alt">
+        © 2025 Alperen Web Tasarım Ödevi
+    </footer>
+</body>
+
+</html>
